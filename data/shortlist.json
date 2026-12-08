@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-08T02:21:41Z",
-  "as_of_date": "2026-12-04",
+  "generated_at_utc": "2026-12-08T23:39:00Z",
+  "as_of_date": "2026-12-08",
   "status": "ok",
   "universe_source": "finviz",
-  "universe_size": 249,
-  "symbols_scored": 247,
+  "universe_size": 247,
+  "symbols_scored": 245,
   "coverage_pct": 99.2,
   "finviz_filters": {
     "Market Cap.": "+Large (over $10bln)",
@@ -18,14 +18,14 @@
   "market": {
     "backdrop_pts": 0,
     "SPY": {
-      "price": 728.08,
-      "sma50": 753.89,
-      "pct_above_sma50": -3.42
+      "price": 724.36,
+      "sma50": 752.06,
+      "pct_above_sma50": -3.68
     },
     "QQQ": {
-      "price": 654.41,
-      "sma50": 698.3,
-      "pct_above_sma50": -6.28
+      "price": 649.73,
+      "sma50": 694.55,
+      "pct_above_sma50": -6.45
     }
   },
   "candidate_count": 0,
