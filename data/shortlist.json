@@ -1,31 +1,24 @@
 {
-  "generated_at_utc": "2026-12-11T05:59:56Z",
-  "as_of_date": "2026-12-10",
+  "generated_at_utc": "2026-12-12T06:00:04Z",
+  "as_of_date": "2026-12-11",
   "status": "ok",
-  "universe_source": "finviz",
-  "universe_size": 245,
-  "symbols_scored": 243,
-  "coverage_pct": 99.2,
-  "finviz_filters": {
-    "Market Cap.": "+Large (over $10bln)",
-    "Average Volume": "Over 1M",
-    "Price": "Over $5",
-    "P/E": "Under 50",
-    "Current Ratio": "Over 1",
-    "Debt/Equity": "Under 1"
-  },
+  "universe_source": "wikipedia_sp500_fallback",
+  "universe_size": 515,
+  "symbols_scored": 512,
+  "coverage_pct": 99.4,
+  "finviz_filters": null,
   "rubric": "pre_score = Trend(30) + Momentum(25) + Backdrop(20) + Volume(5), maximum 80. The agent must independently verify live quotes, spread, news, and earnings before considering a trade.",
   "market": {
     "backdrop_pts": 0,
     "SPY": {
-      "price": 703.5,
-      "sma50": 750.09,
-      "pct_above_sma50": -6.21
+      "price": 705.29,
+      "sma50": 748.92,
+      "pct_above_sma50": -5.83
     },
     "QQQ": {
-      "price": 632.6,
-      "sma50": 690.73,
-      "pct_above_sma50": -8.42
+      "price": 640.57,
+      "sma50": 688.7,
+      "pct_above_sma50": -6.99
     }
   },
   "candidate_count": 0,
