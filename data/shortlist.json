@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-12-12T06:00:04Z",
-  "as_of_date": "2026-12-11",
+  "generated_at_utc": "2026-12-15T10:12:23Z",
+  "as_of_date": "2026-12-14",
   "status": "ok",
   "universe_source": "wikipedia_sp500_fallback",
   "universe_size": 515,
-  "symbols_scored": 512,
-  "coverage_pct": 99.4,
+  "symbols_scored": 511,
+  "coverage_pct": 99.2,
   "finviz_filters": null,
   "rubric": "pre_score = Trend(30) + Momentum(25) + Backdrop(20) + Volume(5), maximum 80. The agent must independently verify live quotes, spread, news, and earnings before considering a trade.",
   "market": {
     "backdrop_pts": 0,
     "SPY": {
-      "price": 705.29,
-      "sma50": 748.92,
-      "pct_above_sma50": -5.83
+      "price": 697.43,
+      "sma50": 747.47,
+      "pct_above_sma50": -6.7
     },
     "QQQ": {
-      "price": 640.57,
-      "sma50": 688.7,
-      "pct_above_sma50": -6.99
+      "price": 631.8,
+      "sma50": 686.34,
+      "pct_above_sma50": -7.95
     }
   },
   "candidate_count": 0,
