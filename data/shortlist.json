@@ -1,12 +1,19 @@
 {
-  "generated_at_utc": "2026-12-15T10:12:23Z",
+  "generated_at_utc": "2026-12-16T06:01:01Z",
   "as_of_date": "2026-12-14",
   "status": "ok",
-  "universe_source": "wikipedia_sp500_fallback",
-  "universe_size": 515,
-  "symbols_scored": 511,
-  "coverage_pct": 99.2,
-  "finviz_filters": null,
+  "universe_source": "finviz",
+  "universe_size": 242,
+  "symbols_scored": 239,
+  "coverage_pct": 98.8,
+  "finviz_filters": {
+    "Market Cap.": "+Large (over $10bln)",
+    "Average Volume": "Over 1M",
+    "Price": "Over $5",
+    "P/E": "Under 50",
+    "Current Ratio": "Over 1",
+    "Debt/Equity": "Under 1"
+  },
   "rubric": "pre_score = Trend(30) + Momentum(25) + Backdrop(20) + Volume(5), maximum 80. The agent must independently verify live quotes, spread, news, and earnings before considering a trade.",
   "market": {
     "backdrop_pts": 0,
