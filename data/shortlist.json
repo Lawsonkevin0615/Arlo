@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-21T21:11:13Z",
-  "as_of_date": "2026-12-18",
+  "generated_at_utc": "2026-12-22T19:29:22Z",
+  "as_of_date": "2026-12-21",
   "status": "ok",
   "universe_source": "finviz",
-  "universe_size": 242,
-  "symbols_scored": 239,
-  "coverage_pct": 98.8,
+  "universe_size": 247,
+  "symbols_scored": 245,
+  "coverage_pct": 99.2,
   "finviz_filters": {
     "Market Cap.": "+Large (over $10bln)",
     "Average Volume": "Over 1M",
@@ -16,18 +16,64 @@
   },
   "rubric": "pre_score = Trend(30) + Momentum(25) + Backdrop(20) + Volume(5), maximum 80. The agent must independently verify live quotes, spread, news, and earnings before considering a trade.",
   "market": {
-    "backdrop_pts": 0,
+    "backdrop_pts": 7,
     "SPY": {
-      "price": 727.39,
-      "sma50": 742.0,
-      "pct_above_sma50": -1.97
+      "price": 731.48,
+      "sma50": 741.06,
+      "pct_above_sma50": -1.29
     },
     "QQQ": {
-      "price": 677.9,
-      "sma50": 678.13,
-      "pct_above_sma50": -0.03
+      "price": 677.99,
+      "sma50": 676.67,
+      "pct_above_sma50": 0.2
     }
   },
-  "candidate_count": 0,
-  "candidates": []
+  "candidate_count": 3,
+  "candidates": [
+    {
+      "ticker": "TOST",
+      "pre_score": 67,
+      "trend": 30,
+      "momentum": 25,
+      "backdrop": 7,
+      "volume_pts": 5,
+      "price": 33.45,
+      "sma50": 33.22,
+      "sma200": 30.09,
+      "roc21_pct": 5.02,
+      "roc63_pct": 12.82,
+      "pct_above_sma50": 0.68,
+      "avg_vol_50d": 8488792
+    },
+    {
+      "ticker": "TXN",
+      "pre_score": 67,
+      "trend": 30,
+      "momentum": 25,
+      "backdrop": 7,
+      "volume_pts": 5,
+      "price": 299.03,
+      "sma50": 287.65,
+      "sma200": 272.9,
+      "roc21_pct": 4.65,
+      "roc63_pct": 10.18,
+      "pct_above_sma50": 3.96,
+      "avg_vol_50d": 8664518
+    },
+    {
+      "ticker": "XLY",
+      "pre_score": 67,
+      "trend": 30,
+      "momentum": 25,
+      "backdrop": 7,
+      "volume_pts": 5,
+      "price": 117.54,
+      "sma50": 116.83,
+      "sma200": 115.44,
+      "roc21_pct": 1.43,
+      "roc63_pct": 4.64,
+      "pct_above_sma50": 0.61,
+      "avg_vol_50d": 8520512
+    }
+  ]
 }
