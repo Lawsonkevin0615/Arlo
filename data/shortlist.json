@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-30T19:45:28Z",
-  "as_of_date": "2026-12-29",
+  "generated_at_utc": "2026-12-31T20:00:37Z",
+  "as_of_date": "2026-12-30",
   "status": "ok",
   "universe_source": "finviz",
-  "universe_size": 241,
-  "symbols_scored": 239,
+  "universe_size": 239,
+  "symbols_scored": 237,
   "coverage_pct": 99.2,
   "finviz_filters": {
     "Market Cap.": "+Large (over $10bln)",
@@ -16,94 +16,18 @@
   },
   "rubric": "pre_score = Trend(30) + Momentum(25) + Backdrop(20) + Volume(5), maximum 80. The agent must independently verify live quotes, spread, news, and earnings before considering a trade.",
   "market": {
-    "backdrop_pts": 7,
+    "backdrop_pts": 0,
     "SPY": {
-      "price": 736.27,
-      "sma50": 737.41,
-      "pct_above_sma50": -0.15
+      "price": 729.61,
+      "sma50": 736.67,
+      "pct_above_sma50": -0.96
     },
     "QQQ": {
-      "price": 674.72,
-      "sma50": 671.15,
-      "pct_above_sma50": 0.53
+      "price": 669.63,
+      "sma50": 670.18,
+      "pct_above_sma50": -0.08
     }
   },
-  "candidate_count": 5,
-  "candidates": [
-    {
-      "ticker": "BRK-B",
-      "pre_score": 67,
-      "trend": 30,
-      "momentum": 25,
-      "backdrop": 7,
-      "volume_pts": 5,
-      "price": 590.88,
-      "sma50": 568.98,
-      "sma200": 512.39,
-      "roc21_pct": 1.74,
-      "roc63_pct": 17.62,
-      "pct_above_sma50": 3.85,
-      "avg_vol_50d": 5088254
-    },
-    {
-      "ticker": "NXPI",
-      "pre_score": 67,
-      "trend": 30,
-      "momentum": 25,
-      "backdrop": 7,
-      "volume_pts": 5,
-      "price": 269.14,
-      "sma50": 256.35,
-      "sma200": 253.1,
-      "roc21_pct": 6.3,
-      "roc63_pct": 13.82,
-      "pct_above_sma50": 4.99,
-      "avg_vol_50d": 5085106
-    },
-    {
-      "ticker": "COP",
-      "pre_score": 67,
-      "trend": 30,
-      "momentum": 25,
-      "backdrop": 7,
-      "volume_pts": 5,
-      "price": 139.56,
-      "sma50": 138.23,
-      "sma200": 126.73,
-      "roc21_pct": 2.02,
-      "roc63_pct": 11.26,
-      "pct_above_sma50": 0.96,
-      "avg_vol_50d": 6848832
-    },
-    {
-      "ticker": "CVX",
-      "pre_score": 67,
-      "trend": 30,
-      "momentum": 25,
-      "backdrop": 7,
-      "volume_pts": 5,
-      "price": 215.13,
-      "sma50": 214.03,
-      "sma200": 199.25,
-      "roc21_pct": 1.26,
-      "roc63_pct": 5.26,
-      "pct_above_sma50": 0.51,
-      "avg_vol_50d": 8140556
-    },
-    {
-      "ticker": "TXN",
-      "pre_score": 67,
-      "trend": 30,
-      "momentum": 25,
-      "backdrop": 7,
-      "volume_pts": 5,
-      "price": 292.01,
-      "sma50": 288.86,
-      "sma200": 275.37,
-      "roc21_pct": 3.6,
-      "roc63_pct": 3.66,
-      "pct_above_sma50": 1.09,
-      "avg_vol_50d": 8399060
-    }
-  ]
+  "candidate_count": 0,
+  "candidates": []
 }
